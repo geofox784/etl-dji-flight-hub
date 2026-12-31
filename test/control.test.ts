@@ -819,6 +819,9 @@ test('control - streams live telemetry over the web socket', async () => {
 
         const first = live.find((f) => f.id === 'dji-1581F7FVC253H00D9BPW-rng')!;
         assert.equal(first.properties.type, 'b-m-p-s-p-i');
+        assert.equal(first.properties.icon, '34ae1613-9645-4222-a9d2-e5f243dea2865/Hunting/crosshair.png');
+        assert.equal(first.properties['marker-color'], '#FF0000');
+        assert.equal(first.properties['marker-opacity'], 1);
         assert.equal(first.properties.callsign, 'Matrice 4E RNG');
         assert.deepEqual(first.geometry.coordinates, [-108.5363, 39.0802, 1398.2]);
         const laser = first.properties.metadata as Record<string, unknown>;

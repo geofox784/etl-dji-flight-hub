@@ -175,7 +175,7 @@ Note that:
 | Aircraft | `a-f-A-M-H-Q` | Device alias, otherwise `<gateway alias> <model>` |
 | Dock | `a-f-G-I-B-A` | Device alias, otherwise `<model> <serial>` |
 | Remote Controller | `a-f-G-U-C-V-U-R` | Device alias, otherwise `<model> <serial>` |
-| Laser Range Finder target | `b-m-p-s-p-i` (Sensor Point of Interest) | `<aircraft callsign> RNG`, uid `dji-<serial>-rng` |
+| Laser Range Finder target | `b-m-p-s-p-i` (Sensor Point of Interest) | `<aircraft callsign> RNG`, uid `dji-<serial>-rng`. Drawn with the red `crosshair` icon of the `Default` Iconset |
 
 | CoT | Thing Model Property | Notes |
 | --- | -------------------- | ----- |

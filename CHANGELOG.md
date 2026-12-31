@@ -12,6 +12,8 @@
 
 ### Pending Release
 
+- :rocket: Draw the Laser Range Finder target with a red crosshair icon so it is easier to see on the map
+
 ### v1.13.0 - 2026-12-25
 
 - :bug: The telemetry web socket connected to its configured host without the SSRF check the REST API calls already had

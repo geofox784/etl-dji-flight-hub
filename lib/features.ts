@@ -65,6 +65,9 @@ export const CoTType: Record<DeviceClass, string> = {
 // Sensor Point of Interest
 export const LaserCoTType = 'b-m-p-s-p-i';
 
+// Default Iconset crosshair - the stock Sensor Point of Interest icon is grey & hard to see on imagery
+export const LaserIcon = '34ae1613-9645-4222-a9d2-e5f243dea2865/Hunting/crosshair.png';
+
 // Wide camera (24mm equivalent, 84° diagonal on a 4:3 sensor) at 1x zoom
 export const SensorFoV = 71.5;
 export const SensorVFoV = 56.8;
@@ -203,6 +206,9 @@ export function stateToFeatures(
             type: 'Feature',
             properties: {
                 type: LaserCoTType,
+                icon: LaserIcon,
+                'marker-color': '#FF0000',
+                'marker-opacity': 1,
                 callsign: `${callsign} RNG`,
                 remarks: [
                     `Laser Range Finder target of ${callsign}`,
